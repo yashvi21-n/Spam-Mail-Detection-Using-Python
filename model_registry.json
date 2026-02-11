@@ -1,0 +1,5 @@
+{
+    "accuracy": 0.90,
+    "f1_score": 0.88,
+    "timestamp": "baseline_model"
+}
